@@ -1532,3 +1532,6 @@ Call log:
 [2026-12-17T15:43:24] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
 [2026-12-17T15:43:26] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
 [2026-12-17T15:43:28] Availability notification NOT delivered (Telegram error above); will retry.
+[2026-12-17T20:01:16] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
+[2026-12-17T20:01:18] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
+[2026-12-17T20:01:20] Availability notification NOT delivered (Telegram error above); will retry.
