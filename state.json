@@ -1,7 +1,7 @@
 {
   "consecutive_failures": 0,
   "alerted_about_failures": false,
-  "available": false,
-  "last_hash": "d5cedab67e5566be417a2bd0806678f4b2525a884a9fb145f096e5ca5c2007f7",
+  "available": true,
+  "last_hash": "8a430c8f890d15a459e52dbe0fd743a40eaee654937ebbb2d319adafeb5f133a",
   "last_notified_hash": "8c1f82776e981746c07442aad7c6584bdfd0babdf611da81de976b9250a27949"
 }
