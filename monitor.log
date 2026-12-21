@@ -1596,3 +1596,6 @@ Call log:
   - waiting for get_by_text(re.compile(r"book now", re.IGNORECASE)).first.locator("xpath=ancestor-or-self::a[1]")
 
 [2026-12-20T22:54:13] No availability.
+[2026-12-21T01:48:37] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
+[2026-12-21T01:48:39] Telegram API returned 401: {"ok":false,"error_code":401,"description":"Unauthorized"}
+[2026-12-21T01:48:41] Availability notification NOT delivered (Telegram error above); will retry.
